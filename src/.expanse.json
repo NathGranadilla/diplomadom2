@@ -1,0 +1,207 @@
+{
+  "entrySpaceId": "06a90085-199d-4cbf-8446-86f895208168",
+  "objects": {
+    "2a3d3c27-3d68-41ef-9a64-8a81d114988d": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.24,
+            "demora": 0,
+            "esGltf": true,
+            "esTextura": false,
+            "esVideo": false
+          }
+        },
+        "__inre_lod__": {
+          "id": "__inre_lod__",
+          "name": "inre-lod-adaptativo",
+          "parameters": {
+            "bias": 1,
+            "manifestUrl": "assets/models/monster/manifest.json",
+            "manualLevel": 0,
+            "mode": "auto"
+          }
+        },
+        "be8b5a0d-acc2-47e1-ab5f-c32b9f72367d": {
+          "id": "be8b5a0d-acc2-47e1-ab5f-c32b9f72367d",
+          "name": "inre-material-modelo",
+          "parameters": {
+            "conservarTexturas": true,
+            "offsetX": 0,
+            "offsetY": 0,
+            "repeatX": 1,
+            "repeatY": 1,
+            "wrap": "repeat"
+          }
+        }
+      },
+      "geometry": null,
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/models/monster/lod3.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "id": "2a3d3c27-3d68-41ef-9a64-8a81d114988d",
+      "material": {
+        "type": "basic",
+        "color": "#ffffff",
+        "roughness": 0.16,
+        "metalness": 0.59
+      },
+      "name": "monster",
+      "order": 0.8418015349803644,
+      "parentId": "e838a4a1-855e-44f6-be1f-a983052bac84",
+      "position": [
+        0.017,
+        0.10599999999999993,
+        0.3740000000000001
+      ],
+      "rotation": [
+        0.7071067811865476,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        0.132,
+        0.132,
+        0.132
+      ]
+    },
+    "a6779753-8255-464d-a054-790bb2cbf512": {
+      "components": {},
+      "geometry": null,
+      "id": "a6779753-8255-464d-a054-790bb2cbf512",
+      "light": {
+        "type": "directional",
+        "intensity": 1
+      },
+      "material": null,
+      "name": "Luz direccional",
+      "order": 2.5,
+      "parentId": "06a90085-199d-4cbf-8446-86f895208168",
+      "position": [
+        20,
+        50,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "c5af7418-c385-43fc-9a00-5704627ce7a8": {
+      "camera": {
+        "type": "perspective",
+        "fov": 60,
+        "nearClip": 0.01,
+        "farClip": 1000,
+        "xr": {
+          "xrCameraType": "world",
+          "phone": "AR",
+          "desktop": "disabled",
+          "headset": "disabled",
+          "direction": "back"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "c5af7418-c385-43fc-9a00-5704627ce7a8",
+      "material": null,
+      "name": "Cámara",
+      "order": 0.5,
+      "parentId": "06a90085-199d-4cbf-8446-86f895208168",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "e838a4a1-855e-44f6-be1f-a983052bac84": {
+      "components": {},
+      "geometry": null,
+      "id": "e838a4a1-855e-44f6-be1f-a983052bac84",
+      "imageTarget": {
+        "name": "WhatsApp_Image_2026-11-28_at_12_01_50_PM"
+      },
+      "material": null,
+      "name": "Marcador · WhatsApp_Image_2026-11-28_at_12_01_50_PM",
+      "order": 4.5,
+      "parentId": "06a90085-199d-4cbf-8446-86f895208168",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "f17b143d-c2f7-4468-8537-e6d035a60418": {
+      "components": {},
+      "geometry": null,
+      "id": "f17b143d-c2f7-4468-8537-e6d035a60418",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Luz ambiental",
+      "order": 1.5,
+      "parentId": "06a90085-199d-4cbf-8446-86f895208168",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "spaces": {
+    "06a90085-199d-4cbf-8446-86f895208168": {
+      "activeCamera": "c5af7418-c385-43fc-9a00-5704627ce7a8",
+      "id": "06a90085-199d-4cbf-8446-86f895208168",
+      "name": "Espacio principal"
+    }
+  }
+}
